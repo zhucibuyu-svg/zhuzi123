@@ -1,0 +1,30 @@
+# 排除 Python 编译文件
+__pycache__/
+*.pyc
+*.pyo
+
+# 排除打包生成的文件
+dist/
+build/
+*.spec
+
+# 排除数据集文件
+*.h5
+
+# 排除日志文件
+*.log
+
+# 排除配置文件
+config.json
+
+# 排除 IDE 文件
+.vscode/
+.idea/
+
+# 排除系统文件
+Thumbs.db
+.DS_Store
+
+# 排除临时文件
+*.tmp
+*.temp
